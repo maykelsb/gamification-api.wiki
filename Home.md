@@ -22,6 +22,7 @@
 * * Amigos – Relacionamentos entre usuários
 
 Exemplos de ecossistema
+
 1. Executar uma ação gera pontos;
 1. Executar uma ação gera pontos da categoria x;
 1. Não é possível executar uma ação caso não possua o privilégio de executá-la;
